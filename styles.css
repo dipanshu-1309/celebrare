@@ -4,11 +4,34 @@
 }
 
 .image{
-  width: 100%;
-  height: 100%;
+  width: 90%;
+  height: 90%;
 }
 
 .myswiper{
   width: 1200px !important;
   height: 2000px !important;
+}
+
+.swiper-slide{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.featues{
+background-color: blue;
+width: 1200px;
+height: 1200px
+}
+
+.main-div{
+width: 2400px;
+height: 2000px;
+}
+
+
+body{
+  display: flex;
+  justify-content: center;
 }
